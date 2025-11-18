@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="800.0" style="-fx-background-color: #ffffff;" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.demo.Controller.TMController">
+   <children>
+      <Text layoutX="281.0" layoutY="93.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Welcome To WORKTOGETHER " wrappingWidth="290.69647216796875">
+         <font>
+            <Font name="Bell MT Bold" size="18.0" />
+         </font>
+      </Text>
+      <HBox layoutX="13.0" layoutY="17.0" prefHeight="44.0" prefWidth="760.0" style="-fx-background-color: #53a8b6;">
+         <children>
+            <ImageView fitHeight="53.0" fitWidth="60.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../Images/Logo1.jpg" />
+               </image>
+            </ImageView>
+            <Text fill="WHITE" layoutX="-6.0" scaleZ="4.0" strokeType="OUTSIDE" strokeWidth="0.0" style="-fx-font-family: arial; -fx-font-weight: Bold;" text="WORK&#10; TOGETHER" textAlignment="CENTER">
+               <font>
+                  <Font name="MT Extra" size="12.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="15.0" top="9.0" />
+               </HBox.margin>
+            </Text>
+         </children>
+      </HBox>
+      <Text fx:id="txtEmailid" layoutX="281.0" layoutY="120.0" strokeType="OUTSIDE" strokeWidth="0.0" wrappingWidth="278.13671875" />
+      <AnchorPane layoutX="235.0" layoutY="139.0" prefHeight="342.0" prefWidth="362.0" style="-fx-background-color: #ffffff;">
+         <children>
+            <Text layoutX="22.0" layoutY="31.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Please enter the Team Id to join team" wrappingWidth="304.29644775390625">
+               <font>
+                  <Font name="Bell MT Bold" size="18.0" />
+               </font>
+            </Text>
+            <TextField fx:id="txtTeamCode" layoutX="22.0" layoutY="49.0" prefHeight="44.0" prefWidth="320.0" />
+            <Button fx:id="BtnContinue" layoutX="13.0" layoutY="111.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="336.0" style="-fx-background-color: #53a8b6;" text="Join" textAlignment="CENTER" textFill="WHITE" />
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

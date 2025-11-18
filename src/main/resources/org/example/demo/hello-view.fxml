@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="704.0" prefWidth="883.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <AnchorPane layoutX="15.0" layoutY="13.0" prefHeight="677.0" prefWidth="843.0">
+         <children>
+            <HBox layoutX="7.0" layoutY="14.0" prefHeight="62.0" prefWidth="828.0">
+               <children>
+                  <ImageView fitHeight="58.0" fitWidth="137.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../../../../../../../../NMIMS/Java/Project%20Logo/Logo1.jpg" />
+                     </image>
+                  </ImageView>
+                  <ImageView fitHeight="49.0" fitWidth="58.0" pickOnBounds="true" preserveRatio="true">
+                     <HBox.margin>
+                        <Insets left="33.0" top="5.0" />
+                     </HBox.margin>
+                     <image>
+                        <Image url="@../../../../../../../../../../NMIMS/Java/Project%20Logo/P.jpg" />
+                     </image>
+                  </ImageView>
+                  <Label prefHeight="18.0" prefWidth="66.0" text="PLAN IT">
+                     <HBox.margin>
+                        <Insets left="-7.0" top="31.0" />
+                     </HBox.margin>
+                  </Label>
+                  <TextField alignment="CENTER" maxHeight="-Infinity" opacity="0.0" prefHeight="62.0" prefWidth="160.0">
+                     <HBox.margin>
+                        <Insets left="501.0" top="11.0" />
+                     </HBox.margin>
+                     <font>
+                        <Font name="Bell MT" size="14.0" />
+                     </font>
+                  </TextField>
+                  <ImageView fitHeight="30.0" fitWidth="20.0" pickOnBounds="true" preserveRatio="true">
+                     <HBox.margin>
+                        <Insets left="-157.0" top="32.0" />
+                     </HBox.margin>
+                     <image>
+                        <Image url="@../../../../../../../../../../NMIMS/Java/Project%20Logo/Search.png" />
+                     </image>
+                  </ImageView>
+                  <TextField prefHeight="26.0" prefWidth="124.0" promptText="Search">
+                     <HBox.margin>
+                        <Insets left="5.0" top="27.0" />
+                     </HBox.margin>
+                  </TextField>
+               </children>
+            </HBox>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

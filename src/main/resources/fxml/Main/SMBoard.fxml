@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.TitledPane?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="700.0" prefWidth="900.0" style="-fx-border-color: #ffffff; -fx-background-color: #ffffff;" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.demo.Controller.BoardController">
+   <children>
+      <HBox prefHeight="43.0" prefWidth="900.0" style="-fx-background-color: #ffffff; -fx-border-color: #C0C0C0;">
+         <children>
+            <ImageView fitHeight="44.0" fitWidth="133.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../Images/Logo1.jpg" />
+               </image>
+            </ImageView>
+            <Text layoutX="-6.0" scaleZ="-24.0" strokeType="OUTSIDE" strokeWidth="0.0" style="-fx-font-family: arial; -fx-font-weight: Bold;" text="WORK&#10; TOGETHER" textAlignment="CENTER" translateZ="-2.0">
+               <font>
+                  <Font name="MT Extra" size="12.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="15.0" top="9.0" />
+               </HBox.margin>
+            </Text>
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Team Member">
+               <HBox.margin>
+                  <Insets left="37.0" top="5.0" />
+               </HBox.margin>
+               <font>
+                  <Font name="Bell MT Bold" size="12.0" />
+               </font>
+            </Text>
+            <ComboBox fx:id="comboBox" prefHeight="26.0" prefWidth="70.0" promptText="Member" style="-fx-background-color: #ffffff;">
+               <HBox.margin>
+                  <Insets left="-69.0" top="16.0" />
+               </HBox.margin>
+            </ComboBox>
+            <TextField promptText="Search">
+               <HBox.margin>
+                  <Insets left="354.0" top="7.0" />
+               </HBox.margin>
+            </TextField>
+            <Text fx:id="UserName" strokeType="OUTSIDE" strokeWidth="0.0" wrappingWidth="92.66015625">
+               <font>
+                  <Font name="Arial Black" size="11.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="19.0" top="7.0" />
+               </HBox.margin>
+            </Text>
+         </children>
+      </HBox>
+      <HBox layoutY="46.0" prefHeight="654.0" prefWidth="200.0" style="-fx-background-color: #ffffff; -fx-border-color: #C0C0C0;">
+         <children>
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="PLANNING">
+               <HBox.margin>
+                  <Insets left="2.0" top="64.0" />
+               </HBox.margin>
+               <font>
+                  <Font name="Dubai Regular" size="12.0" />
+               </font>
+            </Text>
+            <ImageView fitHeight="34.0" fitWidth="39.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../Images/website_1571866.png" />
+               </image>
+               <HBox.margin>
+                  <Insets left="-40.0" top="90.0" />
+               </HBox.margin>
+            </ImageView>
+            <Text fx:id="ProjectName" strokeType="OUTSIDE" strokeWidth="0.0" textAlignment="CENTER" wrappingWidth="154.93670082092285">
+               <HBox.margin>
+                  <Insets left="-58.0" top="10.0" />
+               </HBox.margin>
+               <font>
+                  <Font name="Lucida Handwriting Italic" size="12.0" />
+               </font>
+            </Text>
+            <ImageView fitHeight="34.0" fitWidth="39.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../Images/backlog_17520426.png" />
+               </image>
+               <HBox.margin>
+                  <Insets left="-133.0" top="145.0" />
+               </HBox.margin>
+            </ImageView>
+            <ImageView fitHeight="34.0" fitWidth="39.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../Images/blackboard_4130938.png" />
+               </image>
+               <HBox.margin>
+                  <Insets left="-33.0" top="200.0" />
+               </HBox.margin>
+            </ImageView>
+            <ImageView fitHeight="34.0" fitWidth="39.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../Images/report_11920321.png" />
+               </image>
+               <HBox.margin>
+                  <Insets left="-34.0" top="255.0" />
+               </HBox.margin>
+            </ImageView>
+            <Button fx:id="BtnTimeLine" mnemonicParsing="false" prefHeight="26.0" prefWidth="86.0" style="-fx-background-color: #ffffff;" text="TIMELINE">
+               <HBox.margin>
+                  <Insets left="6.0" top="95.0" />
+               </HBox.margin>
+               <font>
+                  <Font name="Century" size="12.0" />
+               </font>
+            </Button>
+            <Button fx:id="BtnBackLog" mnemonicParsing="false" prefHeight="26.0" prefWidth="86.0" style="-fx-background-color: #FFFFFF;" text="BACKLOG">
+               <HBox.margin>
+                  <Insets left="-87.0" top="151.0" />
+               </HBox.margin>
+            </Button>
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="86.0" style="-fx-background-color: #FFFFFF;" text="BOARD">
+               <HBox.margin>
+                  <Insets left="-85.0" top="204.0" />
+               </HBox.margin>
+            </Button>
+            <Button fx:id="BtnReport" mnemonicParsing="false" prefHeight="26.0" prefWidth="86.0" style="-fx-background-color: #FFFFFF;" text="REPORTS">
+               <HBox.margin>
+                  <Insets left="-88.0" top="259.0" />
+               </HBox.margin>
+            </Button>
+            <Button fx:id="BtnInvitePeople" mnemonicParsing="false" prefHeight="26.0" prefWidth="170.0" style="-fx-background-color: #C0C0C0;" text="Invite People">
+               <HBox.margin>
+                  <Insets left="-143.0" top="557.0" />
+               </HBox.margin>
+            </Button>
+            <Line endX="100.0" startX="-100.0">
+               <HBox.margin>
+                  <Insets left="-177.0" top="383.0" />
+               </HBox.margin>
+            </Line>
+            <Button fx:id="BtnProjecSetting" mnemonicParsing="false" prefHeight="26.0" prefWidth="137.0" style="-fx-background-color: #ffffff;" text="Project Setting">
+               <font>
+                  <Font name="Century" size="12.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="-143.0" top="410.0" />
+               </HBox.margin>
+            </Button>
+            <ImageView fitHeight="34.0" fitWidth="39.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../Images/project-management_4547573.png" />
+               </image>
+               <HBox.margin>
+                  <Insets left="-171.0" top="407.0" />
+               </HBox.margin>
+            </ImageView>
+            <Button fx:id="BtnLogOut" mnemonicParsing="false" prefHeight="26.0" prefWidth="167.0" style="-fx-background-color: #F4BB44;" text="LogOut">
+               <font>
+                  <Font name="Century" size="12.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="-48.0" top="624.0" />
+               </HBox.margin>
+            </Button>
+         </children>
+      </HBox>
+      <ImageView fitHeight="46.0" fitWidth="34.0" layoutX="389.0" layoutY="191.0" pickOnBounds="true" preserveRatio="true" />
+      <Text fx:id="ProjectSetting" layoutX="207.0" layoutY="77.0" strokeType="OUTSIDE" strokeWidth="0.0" textAlignment="CENTER" wrappingWidth="154.93670082092285">
+         <font>
+            <Font name="Arial" size="12.0" />
+         </font>
+      </Text>
+      <Text layoutX="207.0" layoutY="111.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Task Board" textAlignment="CENTER" wrappingWidth="154.93670082092285">
+         <font>
+            <Font name="Dubai Bold" size="20.0" />
+         </font>
+      </Text>
+      <Button fx:id="BtnAddTask" layoutX="728.0" layoutY="55.0" mnemonicParsing="false" prefHeight="34.0" prefWidth="130.0" style="-fx-background-color: #F4BB44;" text="Add Task">
+         <font>
+            <Font name="Century" size="14.0" />
+         </font>
+      </Button>
+      <TitledPane fx:id="ToDoTitlepane" layoutX="225.0" layoutY="155.0" prefHeight="459.0" prefWidth="200.0" style="-fx-background-color: #ffffff;" text="TO DO" />
+      <TitledPane fx:id="InProgressTitlepane" layoutX="446.0" layoutY="155.0" prefHeight="459.0" prefWidth="200.0" style="-fx-background-color: #ffffff;" text="IN PROGRESS" />
+      <TitledPane fx:id="DoneTitlepane" layoutX="669.0" layoutY="155.0" prefHeight="459.0" prefWidth="200.0" style="-fx-background-color: #ffffff;" text="DONE" />
+      <Button fx:id="BtnInProgrss" layoutX="225.0" layoutY="624.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="200.0" style="-fx-background-color: #F4BB44;" text="In Progress">
+         <font>
+            <Font name="Century" size="14.0" />
+         </font>
+      </Button>
+      <Button fx:id="BtnDone" layoutX="444.0" layoutY="624.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="200.0" style="-fx-background-color: #F4BB44;" text="Done">
+         <font>
+            <Font name="Century" size="14.0" />
+         </font>
+      </Button>
+   </children>
+   <padding>
+      <Insets top="-1.0" />
+   </padding>
+</AnchorPane>
